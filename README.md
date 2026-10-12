@@ -2,7 +2,7 @@
 
 **M.S. in Software Engineering, Penn State University · 2024**
 
-I build and ship software across desktop applications, backend systems, automation, data processing, and Android. Most of my work starts with a practical problem and ends with something people can actually use.
+I am a Systems & Backend Software Engineer specializing in robust desktop applications, automated data pipelines, and scalable backend infrastructure.
 
 [Portfolio](https://quantum-yeti.github.io) · [LinkedIn](https://linkedin.com/in/jnkeenan1) · [Microsoft Store](https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US) · [Google Play](https://play.google.com/store/apps/dev?id=8208308725281252914)
 
