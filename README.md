@@ -1,6 +1,6 @@
 # Software Engineer
 
-**M.S. in Software Engineering, Penn State University · 2024**
+**M.S. in Software Engineering, Penn State University**
 
 I am a Systems & Backend Software Engineer specializing in robust desktop applications, automated data pipelines, and scalable backend infrastructure.
 
