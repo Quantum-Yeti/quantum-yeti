@@ -6,6 +6,12 @@ Software Engineer with an M.S. in Software Engineering from Penn State Universit
 
 [Portfolio](https://quantum-yeti.github.io/) · [LinkedIn](https://linkedin.com/in/jnkeenan1) · [Microsoft Store](https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US) · [Google Play](https://play.google.com/store/apps/dev?id=8208308725281252914)
 
+## Areas of Focus
+
+Software Architecture · Application Development · Backend Engineering · Data Engineering · Distributed Systems · Automation · AI/LLM Integration
+
+I'm particularly interested in software engineering roles involving backend development, distributed systems, automation, data, and AI/LLM-powered applications.
+
 ## Technical Skills
 
 **Languages:** Python · Java · SQL
@@ -27,8 +33,3 @@ Adopted by 10+ teams at a Fortune 500 ISP, contributing to a 20% improvement in 
 ### Prophecy | Java · SQLite
 
 Financial forecasting application developed as a master's thesis project. Applies linear regression and financial data analysis to identify trends and automate forecasting reports.
-
-## Areas of Focus
-
-Software Architecture · Application Development · Backend Engineering · Data Engineering · Distributed Systems · Automation · AI/LLM Integration
-I'm particularly interested in software engineering roles involving backend development, distributed systems, automation, data, and AI/LLM-powered applications.
