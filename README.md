@@ -1,35 +1,34 @@
 # Software Engineer
 
-**M.S. in Software Engineering, Penn State University**
+**M.S. in Software Engineering | Penn State University**
 
-I am a Systems & Backend Software Engineer specializing in robust desktop applications, automated data pipelines, and scalable backend infrastructure.
+Software Engineer with an M.S. in Software Engineering from Penn State University and experience developing production applications, internal tools, and data pipelines. Focused on software design, application development, and engineering reliable, maintainable solutions across diverse technologies and platforms.
 
-[Portfolio](https://quantum-yeti.github.io) · [LinkedIn](https://linkedin.com/in/jnkeenan1) · [Microsoft Store](https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US) · [Google Play](https://play.google.com/store/apps/dev?id=8208308725281252914)
+[Portfolio](https://quantum-yeti.github.io/) · [LinkedIn](https://linkedin.com/in/jnkeenan1) · [Microsoft Store](https://apps.microsoft.com/search/publisher?name=QuantumYeti&hl=en-US&gl=US) · [Google Play](https://play.google.com/store/apps/dev?id=8208308725281252914)
 
 ## Technical Skills
 
 **Languages:** Python · Java · SQL
 
-**Frameworks & Libraries:** PySide6 · PyQt6 · Spring Boot · Android SDK · Pandas · NumPy · Scikit-Learn
+**Frameworks & Libraries:** Spring Boot · PySide6 · PyQt6 · Android SDK · Pandas · NumPy · Scikit-Learn
 
 **Tools & Platforms:** Git · GitHub Actions · Docker · Jenkins · JIRA
 
-**Engineering:** REST APIs · CI/CD · Automated Testing · OOP · Multithreading · Async Programming
+**Engineering Practices:** Object-Oriented Design · REST APIs · Automated Testing · CI/CD · Concurrency
 
 ## Featured Projects
 
-### ScratchBoard · Python / PySide6
+### ScratchBoard | Python · PySide6
 
-Desktop application built for ISP support teams, combining modem log parsing, MAC address and vendor lookups, password generation, note-taking, and other common support workflows in one tool.
+Desktop application developed for ISP support operations, consolidating modem log analysis, MAC address and vendor lookups, password generation, and workflow utilities into a unified tool.
 
-The application was adopted by 10+ teams at a Fortune 500 ISP, where it contributed to a measured **20% improvement in productivity**, and is distributed through the Microsoft Store.
+Adopted by 10+ teams at a Fortune 500 ISP, contributing to a 20% improvement in productivity. Distributed through the Microsoft Store.
 
-### Prophecy · Java / SQLite
+### Prophecy | Java · SQLite
 
-Financial forecasting application developed as my master's thesis project. Processes financial datasets, applies linear regression, and automates trend analysis and forecasting reports.
+Financial forecasting application developed as a master's thesis project. Applies linear regression and financial data analysis to identify trends and automate forecasting reports.
 
-## What I Like Building
+## Areas of Focus
 
-Backend systems, desktop applications, automation tools, data pipelines, APIs, and software that solves a real problem.
-
+Software Architecture · Application Development · Backend Engineering · Data Engineering · Distributed Systems · Automation · AI/LLM Integration
 I'm particularly interested in software engineering roles involving backend development, distributed systems, automation, data, and AI/LLM-powered applications.
